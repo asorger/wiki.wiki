@@ -37,5 +37,3 @@ Como existe uma linha em branco a separar, isto é um novo parágrafo.
 - Negrito: **este texto está em negrito** e esta **palavra** também.
 - Riscado: ~~este texto está riscado~~ e esta ~~palavra~~ também.
 - Mono-espaçado: ``print("Olá mundo!")``
-
-python```teste```
