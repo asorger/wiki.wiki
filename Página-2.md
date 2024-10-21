@@ -1,3 +1,5 @@
+[Voltar à página principal](home)
+
 # Sintaxe Extendidado do Markdown
 
 ## Tabelas
