@@ -1,4 +1,4 @@
-[Voltar à página principal](home).
+[Voltar à página principal](Página-1).
 
 # Sintaxe Extendida do do Markdown
 
