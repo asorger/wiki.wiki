@@ -42,7 +42,7 @@ Como existe uma linha em branco a separar, isto é um novo parágrafo.
 
 Para criar um link utiliza-se a sintaxe `[texto](link)`, por exemplo um link para a página inciial da [Universidade do Algarve](https://www.ualg.pt).
 
-Um link para uma página: [página 2](Página 2).
+Um link para uma página: [página 2](Página-2).
 
 Outra forma de criar links é através de referências:
 
