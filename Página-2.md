@@ -1,6 +1,6 @@
 [Voltar à página principal](home).
 
-# Sintaxe Extendidado do Markdown
+# Sintaxe Extendida do do Markdown
 
 ## Tabelas
 
