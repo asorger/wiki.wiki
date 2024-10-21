@@ -2,10 +2,10 @@
 
 ## Tabelas
 
-| Número | Nome | Código Postal | Morada |
-|:------:|:---- | -------------:|:------ |
-| 1234   | António | 8000       | Faro   |
-| 12345  | João | 8200          | Albufeira |
+| Número | Nome    | Código Postal | Morada    |
+|:------:|:------- | -------------:|:--------- |
+| 1234   | António | 8000          | Faro      |
+| 12345  | João    | 8200          | Albufeira |
 
 ## Emojis
 
