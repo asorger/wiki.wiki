@@ -37,3 +37,54 @@ Como existe uma linha em branco a separar, isto é um novo parágrafo.
 - Negrito: **este texto está em negrito** e esta **palavra** também.
 - Riscado: ~~este texto está riscado~~ e esta ~~palavra~~ também.
 - Mono-espaçado: ``print("Olá mundo!")``
+
+## Links
+
+Para criar um link utiliza-se a sintaxe `[texto](link)`, por exemplo um link para a página inciial da [Universidade do Algarve](https://www.ualg.pt).
+
+Um link para uma página: [página 2](pagina2).
+
+Outra forma de criar links é através de referências:
+
+- [Google][Google site]
+- [Github][Github site]
+
+
+[Google site]: https://google.com
+[Github site]: https://github.com
+
+[Voltar ao ínicio](#Welcome-to-the-wiki-wiki)
+
+## Imagens
+
+Link: [gatinhos][gatinhos]
+
+Imagem: ![gatinhos][gatinhos]
+
+Imagem como link: [![gatinhos][gatinhos]][gatinhos]
+
+[gatinhos]: https://wallpapers.com/images/hd/cute-kitten-pictures-efuyfbvkc6on2uis.jpg
+
+## Código
+
+Para escrever código na mesma linha basta usar `print("olá")`, como se pode ver
+
+```py
+if __name__ == "__main__":
+    print("Hello World!")
+```
+
+```c
+#include <stdio.h>
+void main() {
+    printf("Hello World!\n");
+}
+
+```
+
+## Citações
+
+São feitas através do sinal > e um espaço no ínicio da linha:
+
+> The Markdown Guide is a free and open-source reference guide that explains how to use Markdown, the simple and easy-to-use markup language you can use to format virtually any document.
+
